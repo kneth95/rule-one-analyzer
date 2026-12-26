@@ -1,0 +1,427 @@
+{
+  "symbol": "RKT",
+  "name": "Rocket Companies, Inc.",
+  "as_of": "2026-12-26T12:42:51Z",
+  "stale": false,
+  "stale_reason": null,
+  "error": null,
+  "notes": "",
+  "growth_override": null,
+  "price": 15.640000343322754,
+  "tier": "not_yet",
+  "tier_reason": "Not yet: a MOS price couldn't be calculated (see the warnings).",
+  "big_five": {
+    "score": 0,
+    "metrics": {
+      "roic": {
+        "label": "ROIC",
+        "windows": {
+          "10": {
+            "available": false,
+            "value": null,
+            "start_year": null,
+            "end_year": null,
+            "note": null,
+            "pass": false
+          },
+          "5": {
+            "available": true,
+            "value": null,
+            "start_year": 2021,
+            "end_year": 2025,
+            "note": "no ROIC data",
+            "pass": false
+          },
+          "3": {
+            "available": true,
+            "value": null,
+            "start_year": 2023,
+            "end_year": 2025,
+            "note": "no ROIC data",
+            "pass": false
+          },
+          "1": {
+            "available": true,
+            "value": null,
+            "start_year": 2025,
+            "end_year": 2025,
+            "note": "no ROIC data",
+            "pass": false
+          }
+        },
+        "passes": 0,
+        "required": 3,
+        "trend_ok": true,
+        "pass": false
+      },
+      "sales": {
+        "label": "Sales growth",
+        "windows": {
+          "10": {
+            "available": false,
+            "value": null,
+            "start_year": null,
+            "end_year": null,
+            "note": null,
+            "pass": false
+          },
+          "5": {
+            "available": true,
+            "value": null,
+            "start_year": null,
+            "end_year": 2025,
+            "note": "2025 value is missing or not positive",
+            "pass": false
+          },
+          "3": {
+            "available": true,
+            "value": null,
+            "start_year": null,
+            "end_year": 2025,
+            "note": "2025 value is missing or not positive",
+            "pass": false
+          },
+          "1": {
+            "available": true,
+            "value": null,
+            "start_year": null,
+            "end_year": 2025,
+            "note": "2025 value is missing or not positive",
+            "pass": false
+          }
+        },
+        "passes": 0,
+        "required": 3,
+        "trend_ok": true,
+        "pass": false
+      },
+      "eps": {
+        "label": "EPS growth",
+        "windows": {
+          "10": {
+            "available": false,
+            "value": null,
+            "start_year": null,
+            "end_year": null,
+            "note": null,
+            "pass": false
+          },
+          "5": {
+            "available": true,
+            "value": null,
+            "start_year": null,
+            "end_year": 2025,
+            "note": "2025 value is missing or not positive",
+            "pass": false
+          },
+          "3": {
+            "available": true,
+            "value": null,
+            "start_year": null,
+            "end_year": 2025,
+            "note": "2025 value is missing or not positive",
+            "pass": false
+          },
+          "1": {
+            "available": true,
+            "value": null,
+            "start_year": null,
+            "end_year": 2025,
+            "note": "2025 value is missing or not positive",
+            "pass": false
+          }
+        },
+        "passes": 0,
+        "required": 3,
+        "trend_ok": true,
+        "pass": false
+      },
+      "equity": {
+        "label": "Equity growth",
+        "windows": {
+          "10": {
+            "available": false,
+            "value": null,
+            "start_year": null,
+            "end_year": null,
+            "note": null,
+            "pass": false
+          },
+          "5": {
+            "available": true,
+            "value": -0.23891987551803884,
+            "start_year": 2020,
+            "end_year": 2025,
+            "note": null,
+            "pass": false
+          },
+          "3": {
+            "available": true,
+            "value": 0.5911466082562482,
+            "start_year": 2022,
+            "end_year": 2025,
+            "note": null,
+            "pass": true
+          },
+          "1": {
+            "available": true,
+            "value": -0.7299353481426638,
+            "start_year": 2024,
+            "end_year": 2025,
+            "note": null,
+            "pass": false
+          }
+        },
+        "passes": 1,
+        "required": 3,
+        "trend_ok": false,
+        "pass": false
+      },
+      "fcf": {
+        "label": "Free cash flow growth",
+        "windows": {
+          "10": {
+            "available": false,
+            "value": null,
+            "start_year": null,
+            "end_year": null,
+            "note": null,
+            "pass": false
+          },
+          "5": {
+            "available": true,
+            "value": null,
+            "start_year": null,
+            "end_year": 2025,
+            "note": "2025 value is missing or not positive",
+            "pass": false
+          },
+          "3": {
+            "available": true,
+            "value": null,
+            "start_year": null,
+            "end_year": 2025,
+            "note": "2025 value is missing or not positive",
+            "pass": false
+          },
+          "1": {
+            "available": true,
+            "value": null,
+            "start_year": null,
+            "end_year": 2025,
+            "note": "2025 value is missing or not positive",
+            "pass": false
+          }
+        },
+        "passes": 0,
+        "required": 3,
+        "trend_ok": true,
+        "pass": false
+      }
+    },
+    "debt": {
+      "year": 2025,
+      "total_debt": 0.0,
+      "fcf": -4018000000.0,
+      "payoff_years": 0.0,
+      "pass": true
+    }
+  },
+  "valuation": {
+    "computable": false,
+    "growth_rate": -0.23891987551803884,
+    "growth_source": "historical equity growth",
+    "equity_growth": -0.23891987551803884,
+    "analyst_growth": null,
+    "price": 15.640000343322754,
+    "current_eps": -0.05,
+    "eps_year": 2025,
+    "historical_pe_avg": 24.03554186026967,
+    "historical_pe_years": 4,
+    "pe_from_growth": null,
+    "future_eps": null,
+    "future_pe": null,
+    "future_price": null,
+    "sticker_price": null,
+    "mos_price": null,
+    "pct_from_mos": null,
+    "owner_earnings_ps": -0.017014998883347215,
+    "ten_cap_price": null,
+    "fcf_ps": -3.038500689479516,
+    "payback_price": null
+  },
+  "history": {
+    "years": [
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "fy_end": {
+      "2018": "2018-12-31",
+      "2019": "2019-12-31",
+      "2020": "2020-12-31",
+      "2021": "2021-12-31",
+      "2022": "2022-12-31",
+      "2023": "2023-12-31",
+      "2024": "2024-12-31",
+      "2025": "2025-12-31"
+    },
+    "revenue": {},
+    "operating_income": {},
+    "pretax_income": {
+      "2019": 904440000.0,
+      "2020": 9531657000.0,
+      "2021": 6184901000.0,
+      "2022": 741911000.0,
+      "2023": -403000000.0,
+      "2024": 668000000.0,
+      "2025": -214000000.0,
+      "2018": 618104000.0
+    },
+    "income_tax": {
+      "2018": 3244000.0,
+      "2019": 7310000.0,
+      "2020": 132381000.0,
+      "2021": 112738000.0,
+      "2022": 41978000.0,
+      "2023": -13000000.0,
+      "2024": 32000000.0,
+      "2025": 20000000.0
+    },
+    "net_income": {
+      "2018": 0.0,
+      "2019": 0.0,
+      "2020": 197951000.0,
+      "2021": 308210000.0,
+      "2022": 46421000.0,
+      "2023": -16000000.0,
+      "2024": 29000000.0,
+      "2025": -68000000.0
+    },
+    "eps_diluted": {
+      "2020": 1.76,
+      "2021": 2.32,
+      "2022": 0.28,
+      "2023": -0.15,
+      "2024": 0.21,
+      "2025": -0.05
+    },
+    "shares_diluted": {
+      "2020": 116238493.0,
+      "2021": 1989433567.0,
+      "2022": 1971620573.0,
+      "2023": 1980523690.0,
+      "2024": 141037083.0,
+      "2025": 1322362708.0
+    },
+    "equity": {
+      "2018": 2788786000.0,
+      "2019": 3515555000.0,
+      "2020": 7882156000.0,
+      "2021": 9759532000.0,
+      "2022": 8475000000.0,
+      "2023": 8302000000.0,
+      "2024": 9043000000.0,
+      "2025": 22898000000.0
+    },
+    "bvps": {
+      "2020": 67.8102046625811,
+      "2021": 4.905683789540684,
+      "2022": 4.29849440407518,
+      "2023": 4.191820598722553,
+      "2024": 64.11788876830359,
+      "2025": 17.315975308039313
+    },
+    "total_debt": {
+      "2018": 0.0,
+      "2019": 0.0,
+      "2020": 0.0,
+      "2021": 0.0,
+      "2022": 0.0,
+      "2023": 0.0,
+      "2024": 0.0,
+      "2025": 0.0
+    },
+    "operating_cash_flow": {
+      "2018": 1431181000.0,
+      "2019": -6978725000.0,
+      "2020": -1677370000.0,
+      "2021": 7743928000.0,
+      "2022": 10823495000.0,
+      "2023": 111000000.0,
+      "2024": -2630000000.0,
+      "2025": -3927000000.0
+    },
+    "capex": {
+      "2018": 64473000.0,
+      "2019": 48842000.0,
+      "2020": 106346000.0,
+      "2021": 118291000.0,
+      "2022": 93124000.0,
+      "2023": 60000000.0,
+      "2024": 68000000.0,
+      "2025": 91000000.0
+    },
+    "fcf": {
+      "2018": 1366708000.0,
+      "2019": -7027567000.0,
+      "2020": -1783716000.0,
+      "2021": 7625637000.0,
+      "2022": 10730371000.0,
+      "2023": 51000000.0,
+      "2024": -2698000000.0,
+      "2025": -4018000000.0
+    },
+    "dep_amort": {
+      "2023": 88000000.0,
+      "2024": 89000000.0,
+      "2025": 104000000.0,
+      "2018": 76917000.0,
+      "2019": 74952000.0,
+      "2020": 74316000.0,
+      "2021": 74713000.0,
+      "2022": 94020000.0
+    },
+    "change_ar": {},
+    "change_ap": {
+      "2018": -49083000.0,
+      "2019": 64670000.0,
+      "2020": 94562000.0,
+      "2021": 11170000.0,
+      "2022": -155213000.0,
+      "2023": 55000000.0,
+      "2024": 10000000.0,
+      "2025": -33000000.0
+    },
+    "roic": {},
+    "pe": {
+      "2020": 11.488635973496871,
+      "2021": 6.03448275862069,
+      "2022": 24.999999999999996,
+      "2024": 53.619048708961124
+    }
+  },
+  "warnings": [
+    "No long-term debt found in the filings, so debt is treated as zero.",
+    "Only 8 years of annual data available; the 10-year checks use what exists.",
+    "ROIC 5-year: no ROIC data.",
+    "ROIC 3-year: no ROIC data.",
+    "ROIC 1-year: no ROIC data.",
+    "Sales growth 5-year: 2025 value is missing or not positive.",
+    "Sales growth 3-year: 2025 value is missing or not positive.",
+    "Sales growth 1-year: 2025 value is missing or not positive.",
+    "EPS growth 5-year: 2025 value is missing or not positive.",
+    "EPS growth 3-year: 2025 value is missing or not positive.",
+    "EPS growth 1-year: 2025 value is missing or not positive.",
+    "Free cash flow growth 5-year: 2025 value is missing or not positive.",
+    "Free cash flow growth 3-year: 2025 value is missing or not positive.",
+    "Free cash flow growth 1-year: 2025 value is missing or not positive.",
+    "No analyst 5-year growth estimate available; using historical equity growth only.",
+    "Latest EPS is missing, zero or negative, so a Sticker Price can't be calculated."
+  ]
+}
